@@ -6,6 +6,7 @@ const PUBLIC_PATHS = new Set([
   "/reset-password",
   "/privacy",
   "/terms",
+  "/ai-disclosures",
 ]);
 
 /** Routes that do not require auth (marketing + auth flows). */

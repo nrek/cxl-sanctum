@@ -18,3 +18,7 @@ Keep changes scoped: API contract changes belong in `server/` first; the UI shou
 ## Security
 
 See [SECURITY.md](SECURITY.md) and the package-level `SECURITY.md` files before filing public issues about vulnerabilities.
+
+## AI-assisted development
+
+For the division of responsibility between the human maintainer and AI-assisted development tools, see [AI_DISCLOSURES.md](AI_DISCLOSURES.md).

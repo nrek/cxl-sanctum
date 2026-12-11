@@ -80,6 +80,10 @@ export default function HomePage() {
         <Link href="/terms" className="link-accent">
           Terms
         </Link>
+        <span aria-hidden>·</span>
+        <Link href="/ai-disclosures" className="link-accent">
+          AI Disclosures
+        </Link>
       </footer>
     </div>
   );

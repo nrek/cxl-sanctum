@@ -24,6 +24,9 @@ export default function LegalPage({
             <Link href="/terms" className="link-accent">
               Terms
             </Link>
+            <Link href="/ai-disclosures" className="link-accent">
+              AI Disclosures
+            </Link>
           </nav>
         </div>
 

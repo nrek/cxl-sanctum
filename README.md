@@ -92,5 +92,6 @@ export NEXT_PUBLIC_API_URL=https://your-domain.example.com/api
 | [LICENSE](LICENSE) | MIT License. |
 | [SECURITY.md](SECURITY.md) | Reporting vulnerabilities; umbrella policy. |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How we work in this monorepo. |
+| [AI_DISCLOSURES.md](AI_DISCLOSURES.md) | Development responsibility and AI-assisted execution. |
 
 Treat this repository as a single project: version control and releases apply to **`server/`** and **`ui/`** together.
